@@ -1,1 +1,1 @@
-Welcome to the inf wiki!
+# API to work with something
